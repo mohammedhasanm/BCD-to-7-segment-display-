@@ -19,7 +19,7 @@ Compile and simulate in Quartus II simulator.
 Observe waveform to verify segment patterns.
 
 ## Verilog 
- '''
+```
  // BCD to 7-Segment Decoder (Common Cathode)
 module bcd_to_7seg (
     input  [3:0] bcd,     // 4-bit BCD input
@@ -41,9 +41,9 @@ module bcd_to_7seg (
         endcase
     end
 endmodule
-'''
+```
 ## Testbench
-'''
+```
 timescale 1ns/1ps
 module tb_bcd_to_7seg;
     reg  [3:0] bcd;
@@ -72,7 +72,7 @@ module tb_bcd_to_7seg;
         $finish;
     end
 endmodule
-'''
+```
 ## OUTPUT
 
 ## RESULT
