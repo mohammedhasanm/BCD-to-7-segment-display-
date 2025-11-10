@@ -1,10 +1,10 @@
 # BCD-to-7-segment-display-
 ## EXPERIMENT 2: Design and Implementation of BCD to 7-Segment Display using Verilog
 ## AIM
-To design and implement a BCD to 7-segment display decoder in Verilog HDL using Quartus II software.
+To design and implement a BCD to 7-segment display decoder in Verilog HDL using Vivado.
 
 ## TOOLS REQUIRED
-Intel Quartus II Software
+Vivado
 Computer System with Windows OS
 
 ## THEORY
@@ -12,10 +12,10 @@ A BCD (Binary Coded Decimal) to 7-segment decoder converts a 4-bit binary input 
 Each segment lights up based on the combination of input bits representing decimal numbers 0–9.
 
 ## PROCEDURE
-Open Quartus II → Create new project.
+Open Vivado → Create new project.
 Write Verilog code for bcd_to_7segment.v and save.
 Write and save testbench tb_bcd_to_7segment.v.
-Compile and simulate in Quartus II simulator.
+Compile and simulate in vivado simulator.
 Observe waveform to verify segment patterns.
 
 ## Verilog 
