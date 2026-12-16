@@ -1,4 +1,6 @@
 # BCD-to-7-segment-display-
+## NAME : MOHAMMED HASAN M
+## REG NUM: 26019632
 ## EXPERIMENT 2: Design and Implementation of BCD to 7-Segment Display using Verilog
 ## AIM
 To design and implement a BCD to 7-segment display decoder in Verilog HDL using Vivado.
@@ -74,6 +76,8 @@ module tb_bcd_to_7seg;
 endmodule
 ```
 ## OUTPUT
+<img width="500" height="272" alt="image" src="https://github.com/user-attachments/assets/37a4945d-bc02-4c59-98ab-a7d5b5bdf788" />
+
 
 ## RESULT
 BCD to 7-segment display decoder successfully implemented and simulated.
